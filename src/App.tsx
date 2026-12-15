@@ -9,7 +9,7 @@ type Page = 'home'|'overview'|'apply'|'repayments'|'history'|'profile'|'admin'|'
 const fmt=(n:number)=>new Intl.NumberFormat('en-KE').format(n)
 const chart=[{d:'Mon',paid:1200,due:1500},{d:'Tue',paid:1800,due:1500},{d:'Wed',paid:1400,due:1500},{d:'Thu',paid:2200,due:1800},{d:'Fri',paid:1900,due:1800},{d:'Sat',paid:2600,due:2200},{d:'Sun',paid:2300,due:2200}]
 const repayments=Array.from({length:30},(_,i)=>({day:i+1,status:i<8?'paid':i===8?'today':'future'}))
-function Brand(){return <div className="brand"><span className="brand-icon"><TrendingUp size={20}/></span><b>pushup<span>credit</span></b></div>}
+function Brand(){return <div className="brand"><img src="/pushup-logo.svg" alt="PushUp Credit"/></div>}
 function App(){
  const [page,setPage]=useState<Page>('home'),[role,setRole]=useState<'customer'|'admin'>('customer'),[mobile,setMobile]=useState(false),[modal,setModal]=useState(''),[toast,setToast]=useState(''),[amount,setAmount]=useState(3000),[days,setDays]=useState(30),[visible,setVisible]=useState(true),[tab,setTab]=useState('All'),[query,setQuery]=useState('')
  const fee=amount*.2,total=amount+fee,daily=Math.ceil(total/days)
