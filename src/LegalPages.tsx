@@ -129,7 +129,7 @@ const links = [
   ['Complaints', '/complaints'], ['Contact', '/contact']
 ]
 export default function LegalPages({ path = window.location.pathname }: { path?: string }) {
-  const key = path.split('/').filter(Boolean).join('').replaceAll('-', '') || 'about'
+  const key = path.split('/').filter(Boolean).join('').split('-').join('') || 'about'
   const routeMap: Record<string,string> = { 'responsiblelending':'responsible', 'terms':'terms', 'termsandconditions':'terms', 'privacy':'privacy', 'privacypolicy':'privacy', 'fees':'fees', 'eligibility':'eligibility', 'help':'help', 'faq':'help', 'contact':'contact', 'about':'about', 'security':'security', 'complaints':'complaints' }
   const page = pages[routeMap[key] || 'about']
   return <div className="legal-site">
