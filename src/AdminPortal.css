@@ -46,3 +46,18 @@
 .pa-upload-preview small{display:flex;align-items:center;gap:4px;font-size:8px;color:#4c8252;overflow-wrap:anywhere}
 .pa-empty{padding:22px;text-align:center;color:#89978d;font-size:10px;background:#f8faf7;border-radius:9px;margin:12px 0}
 @media(max-width:560px){.pa-onboard-modal{max-height:94vh;padding:14px}.pa-upload-grid{grid-template-columns:1fr 1fr}.pa-form-section{padding:11px}.pa-upload-field{padding:8px}}
+
+.brand img{display:block;width:176px;height:auto;max-height:54px;object-fit:contain}
+.pa-logo-img{display:block;width:100%;height:auto;max-height:62px;object-fit:contain;background:#fff;border-radius:10px;padding:6px 9px;box-sizing:border-box}
+.pa-brand{gap:10px;align-items:center}
+.pa-brand>span{display:none}
+.pa-rules-panel{border:1px solid #dce9d7;background:#f6faf3;border-radius:12px;padding:15px;margin:14px 0;color:#536a57}
+.pa-rules-panel h3{display:flex;align-items:center;gap:7px;font-size:11px;color:#28583a;margin:0 0 10px}
+.pa-rules-panel ul{margin:0 0 12px;padding-left:17px}
+.pa-rules-panel li{font-size:9px;line-height:1.7;margin:3px 0}
+.pa-rules-panel>div{background:#fff8eb;border:1px solid #f0e4c8;border-radius:8px;padding:10px}
+.pa-rules-panel>div b{font-size:9px;color:#8a6934}
+.pa-rules-panel>div p{font-size:8px;line-height:1.65;color:#88764e;margin:5px 0 0}
+.pa-terms-check{display:flex;align-items:flex-start;gap:8px;margin-top:12px;font-size:9px;line-height:1.6;color:#405d46;font-weight:700}
+.pa-terms-check input{margin-top:2px;accent-color:#36784a;flex-shrink:0}
+@media(max-width:560px){.brand img{width:148px;max-height:46px}.pa-logo-img{max-height:53px}}
