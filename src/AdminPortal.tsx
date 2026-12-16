@@ -14,7 +14,8 @@ const money=(n:number)=>'KSh '+new Intl.NumberFormat('en-KE').format(n)
 const blankForm=()=>({name:'',phone:'',location:'',nationalId:'',email:'',guarantorName:'',guarantorPhone:'',guarantorId:'',amount:'',term:'21',termsAccepted:false,passport:null as UploadDoc|null,idFront:null as UploadDoc|null,idBack:null as UploadDoc|null,guarantorPassport:null as UploadDoc|null,guarantorFront:null as UploadDoc|null,guarantorBack:null as UploadDoc|null})
 const initialCustomers:Customer[]=[]
 const initialApps:Application[]=[]
-const trend=[]
+type TrendPoint={day:string;collected:number;expected:number}
+const trend:TrendPoint[]=[]
 const nav:{id:Section;label:string;icon:any;group:string}[]=[
 {id:'overview',label:'Overview',icon:LayoutDashboard,group:'WORKSPACE'},{id:'customers',label:'Customers',icon:Users,group:'LENDING'},{id:'applications',label:'Loan applications',icon:FileText,group:'LENDING'},{id:'loans',label:'Active loans',icon:Wallet,group:'LENDING'},{id:'repayments',label:'Repayments',icon:CalendarDays,group:'LENDING'},{id:'collections',label:'Collections',icon:HandCoins,group:'OPERATIONS'},{id:'reports',label:'Reports & analytics',icon:Activity,group:'INSIGHTS'},{id:'settings',label:'Settings',icon:Settings,group:'SYSTEM'}
 ]
